@@ -6,6 +6,7 @@ This public repository hosts documentation images and screenshots for my VS Code
 
 - **oemanagergui** - OE Manager GUI for PASOE Agent Management
 - **git-staging-view** - Git Staging View
+- **datadigger-reloaded** - DataDigger Reloaded (OpenEdge database browser)
 
 ## Usage
 
